@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMA Nusantara Cendekia — Unggul, Berkarakter, Mendunia</title>
+  <meta name="description" content="Website resmi SMA Nusantara Cendekia. Sekolah menengah atas modern dengan program unggulan Sains, Teknologi, Bahasa, Seni, dan Kewirausahaan." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ======================== NAVBAR ======================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#beranda" class="logo" aria-label="Beranda SMA Nusantara Cendekia">
+        <div class="logo-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+            <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-title">SMA Nusantara</span>
+          <span class="logo-subtitle">Cendekia</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi Utama">
+        <a href="#beranda" class="nav-link active">Beranda</a>
+        <a href="#profil" class="nav-link">Profil</a>
+        <a href="#program" class="nav-link">Program</a>
+        <a href="#berita" class="nav-link">Berita</a>
+        <a href="#galeri" class="nav-link">Galeri</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Ubah tema gelap atau terang" title="Ubah Tema">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Buka menu navigasi" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ======================== HERO SECTION ======================== -->
+    <section class="hero" id="beranda">
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="badge-pill">Penerimaan Peserta Didik Baru 2026/2027 Dibuka</span>
+          <h1 class="hero-title">
+            Membentuk Generasi <span class="text-gradient">Cerdas, Berkarakter</span> &amp; Siap Masa Depan
+          </h1>
+          <p class="hero-tagline">
+            SMA Nusantara Cendekia menghadirkan pendidikan holistik berbasis riset, teknologi, dan nilai-nilai luhur bangsa untuk mengantarkan siswa meraih prestasi nasional maupun internasional.
+          </p>
+          <div class="hero-cta">
+            <a href="#program" class="btn btn-primary">Jelajahi Program</a>
+            <a href="#kontak" class="btn btn-outline">Info PPDB</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card-showcase">
+            <div class="showcase-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="showcase-label">Lingkungan Belajar Modern</span>
+            </div>
+            <div class="showcase-body">
+              <div class="showcase-metric">
+                <div class="metric-icon">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>Kurikulum Merdeka Plus</strong>
+                  <p>Integrasi STEM, Literasi Digital &amp; Bahasa Asing</p>
+                </div>
+              </div>
+              <div class="showcase-metric">
+                <div class="metric-icon accent-amber">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="8" r="7"/>
+                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                  </svg>
+                </div>
+                <div>
+                  <strong>120+ Prestasi Tahunan</strong>
+                  <p>Olimpiade Sains, Robotik, Seni &amp; Olahraga</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Statistik Sekolah (Animasi Counter) -->
+      <div class="container stats-wrapper" id="statsSection">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-number" data-target="1250" data-suffix="+">0</div>
+            <div class="stat-label">Siswa Aktif</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="85" data-suffix="+">0</div>
+            <div class="stat-label">Guru &amp; Staf Ahli</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-text="A">A</div>
+            <div class="stat-label">Akreditasi Unggul</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-number" data-target="99" data-suffix="%">0</div>
+            <div class="stat-label">Tingkat Kelulusan PTN</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PROFIL SINGKAT ======================== -->
+    <section class="section profil-section" id="profil">
+      <div class="container">
+        <div class="profil-grid">
+          <div class="profil-info">
+            <span class="section-tag">Profil Sekolah</span>
+            <h2 class="section-title">Dedikasi 25 Tahun Mencetak Pemimpin Masa Depan</h2>
+            <p class="section-desc">
+              Berdiri sejak tahun 2001, SMA Nusantara Cendekia terus berinovasi menggabungkan ketangguhan akademik dengan pengembangan karakter, kreativitas, dan kepemimpinan.
+            </p>
+            <ul class="profil-highlights">
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Laboratorium Sains, Komputer, dan Studio Multimedia berstandar industri.</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Bimbingan intensif persiapan UTBK-SNBT dan beasiswa luar negeri.</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Ekosistem sekolah hijau (Adiwiyata) yang nyaman dan ramah anak.</span>
+              </li>
+            </ul>
+          </div>
+          <div class="profil-vision-cards">
+            <div class="vision-card">
+              <h3>Visi Kami</h3>
+              <p>Menjadi sekolah menengah atas rujukan nasional yang unggul dalam ilmu pengetahuan, teknologi, berkarakter Pancasila, dan berwawasan global.</p>
+            </div>
+            <div class="vision-card accent-border">
+              <h3>Misi Utama</h3>
+              <p>Menyelenggarakan pembelajaran aktif berbasis riset, menumbuhkan budaya literasi, serta memfasilitasi bakat siswa di bidang akademik maupun non-akademik.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== PROGRAM UNGGULAN ======================== -->
+    <section class="section program-section" id="program">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Keunggulan &amp; Program</span>
+          <h2 class="section-title">Program Unggulan Kami</h2>
+          <p class="section-desc">Klik setiap kartu program untuk melihat detail kurikulum, fasilitas, dan prospek pengembangan siswa.</p>
+        </div>
+
+        <div class="program-grid">
+          <!-- Card 1 -->
+          <article class="program-card" tabindex="0" role="button" data-program="sains">
+            <div class="program-icon bg-cyan">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 3h6v7l5 9a2 2 0 0 1-1.7 3H5.7A2 2 0 0 1 4 19l5-9V3z"/>
+                <path d="M8 3h8"/>
+              </svg>
+            </div>
+            <h3>Sains &amp; Teknologi</h3>
+            <p>Pembinaan olimpiade sains, riset terapan, pemrograman, dan klub robotik dengan laboratorium modern.</p>
+            <span class="card-link">Lihat Detail →</span>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="program-card" tabindex="0" role="button" data-program="bahasa">
+            <div class="program-icon bg-navy">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+              </svg>
+            </div>
+            <h3>Bahasa &amp; Literasi</h3>
+            <p>Program bilingual, persiapan TOEFL/IELTS, debat bahasa Inggris, serta jurnalistik sekolah yang aktif.</p>
+            <span class="card-link">Lihat Detail →</span>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="program-card" tabindex="0" role="button" data-program="seni">
+            <div class="program-icon bg-amber">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <polygon points="10 8 16 12 10 16 10 8"/>
+              </svg>
+            </div>
+            <h3>Seni &amp; Olahraga</h3>
+            <p>Pengembangan bakat musik, tari tradisional, desain grafis, futsal, basket, dan bulu tangkis berprestasi.</p>
+            <span class="card-link">Lihat Detail →</span>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="program-card" tabindex="0" role="button" data-program="wirausaha">
+            <div class="program-icon bg-cyan">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+              </svg>
+            </div>
+            <h3>Kewirausahaan</h3>
+            <p>Inkubator bisnis siswa, pelatihan pemasaran digital, dan manajemen proyek sosial berbasis komunitas.</p>
+            <span class="card-link">Lihat Detail →</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== BERITA & PENGUMUMAN ======================== -->
+    <section class="section berita-section" id="berita">
+      <div class="container">
+        <div class="section-header-flex">
+          <div>
+            <span class="section-tag">Kabar Terkini</span>
+            <h2 class="section-title">Berita &amp; Pengumuman</h2>
+          </div>
+
+          <!-- Filter Kategori -->
+          <div class="filter-tabs" role="tablist" aria-label="Filter kategori berita">
+            <button class="filter-btn active" data-filter="semua" role="tab" aria-selected="true">Semua</button>
+            <button class="filter-btn" data-filter="akademik" role="tab" aria-selected="false">Akademik</button>
+            <button class="filter-btn" data-filter="prestasi" role="tab" aria-selected="false">Prestasi</button>
+            <button class="filter-btn" data-filter="pengumuman" role="tab" aria-selected="false">Pengumuman</button>
+          </div>
+        </div>
+
+        <div class="berita-grid" id="beritaGrid">
+          <!-- Berita 1 -->
+          <article class="berita-card" data-category="prestasi">
+            <div class="berita-meta">
+              <span class="badge badge-amber">Prestasi</span>
+              <time datetime="2026-12-15">15 Des 2026</time>
+            </div>
+            <h3>Tim Robotik Raih Medali Emas di Kompetisi Nasional 2026</h3>
+            <p>Tiga siswa kelas XI berhasil mengungguli 80 tim dari seluruh Indonesia dengan inovasi robot pemilah sampah otomatis.</p>
+          </article>
+
+          <!-- Berita 2 -->
+          <article class="berita-card" data-category="pengumuman">
+            <div class="berita-meta">
+              <span class="badge badge-cyan">Pengumuman</span>
+              <time datetime="2026-12-10">10 Des 2026</time>
+            </div>
+            <h3>Jadwal Pendaftaran PPDB Gelombang 1 Tahun Ajaran 2026/2027</h3>
+            <p>Pendaftaran jalur prestasi dan reguler dibuka mulai Januari 2027. Simak syarat berkas dan alur seleksi daring di sini.</p>
+          </article>
+
+          <!-- Berita 3 -->
+          <article class="berita-card" data-category="akademik">
+            <div class="berita-meta">
+              <span class="badge badge-navy">Akademik</span>
+              <time datetime="2026-12-05">05 Des 2026</time>
+            </div>
+            <h3>Workshop Penulisan Karya Ilmiah Remaja Bersama Peneliti LIPI</h3>
+            <p>Siswa kelas X dan XI mengikuti pelatihan intensif metodologi penelitian untuk mempersiapkan lomba karya tulis ilmiah.</p>
+          </article>
+
+          <!-- Berita 4 -->
+          <article class="berita-card" data-category="prestasi">
+            <div class="berita-meta">
+              <span class="badge badge-amber">Prestasi</span>
+              <time datetime="2026-11-28">28 Nov 2026</time>
+            </div>
+            <h3>Juara 1 Debat Bahasa Inggris Tingkat Provinsi</h3>
+            <p>Tim debat SMA Nusantara Cendekia kembali mempertahankan gelar juara umum pada ajang English Debate Championship.</p>
+          </article>
+
+          <!-- Berita 5 -->
+          <article class="berita-card" data-category="akademik">
+            <div class="berita-meta">
+              <span class="badge badge-navy">Akademik</span>
+              <time datetime="2026-11-20">20 Nov 2026</time>
+            </div>
+            <h3>Try Out Akbar UTBK-SNBT Berbasis Komputer</h3>
+            <p>Seluruh siswa kelas XII mengikuti simulasi UTBK gelombang kedua guna memetakan kesiapan masuk perguruan tinggi negeri.</p>
+          </article>
+
+          <!-- Berita 6 -->
+          <article class="berita-card" data-category="pengumuman">
+            <div class="berita-meta">
+              <span class="badge badge-cyan">Pengumuman</span>
+              <time datetime="2026-11-12">12 Nov 2026</time>
+            </div>
+            <h3>Libur Akhir Semester Ganjil &amp; Pembagian Rapor</h3>
+            <p>Pembagian rapor semester ganjil dilaksanakan pada 19 Desember 2026, dilanjutkan libur semester hingga 4 Januari 2027.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== GALERI KEGIATAN ======================== -->
+    <section class="section galeri-section" id="galeri">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-tag">Dokumentasi</span>
+          <h2 class="section-title">Galeri Kegiatan Sekolah</h2>
+          <p class="section-desc">Klik gambar untuk memperbesar dan melihat keterangan kegiatan.</p>
+        </div>
+
+        <div class="galeri-grid">
+          <figure class="galeri-item" tabindex="0" role="button" data-title="Praktikum Kimia &amp; Biologi di Laboratorium Terpadu" data-img="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80">
+            <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=600&q=80" alt="Praktikum Sains" loading="lazy" />
+            <figcaption>Praktikum Sains Terpadu</figcaption>
+          </figure>
+
+          <figure class="galeri-item" tabindex="0" role="button" data-title="Kegiatan Belajar Kolaboratif di Perpustakaan Digital" data-img="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80">
+            <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80" alt="Diskusi Siswa" loading="lazy" />
+            <figcaption>Diskusi &amp; Literasi</figcaption>
+          </figure>
+
+          <figure class="galeri-item" tabindex="0" role="button" data-title="Pelatihan Coding &amp; Robotik Ekstrakurikuler IT" data-img="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=80">
+            <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80" alt="Ekstrakurikuler IT" loading="lazy" />
+            <figcaption>Klub Coding &amp; Robotik</figcaption>
+          </figure>
+
+          <figure class="galeri-item" tabindex="0" role="button" data-title="Upacara &amp; Peringatan Hari Pendidikan Nasional" data-img="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=600&q=80" alt="Kegiatan Akademik" loading="lazy" />
+            <figcaption>Wisuda &amp; Apresiasi Siswa</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================== KONTAK & PPDB SINGKAT ======================== -->
+    <section class="section kontak-section" id="kontak">
+      <div class="container">
+        <div class="kontak-grid">
+          <div class="kontak-info">
+            <span class="section-tag">Hubungi Kami</span>
+            <h2 class="section-title">Informasi Kontak &amp; PPDB</h2>
+            <p class="section-desc">
+              Punya pertanyaan seputar pendaftaran siswa baru, beasiswa, atau jadwal kunjungan sekolah? Kirimkan pesan melalui formulir di samping.
+            </p>
+
+            <div class="info-list">
+              <div class="info-item">
+                <strong>Alamat Sekolah</strong>
+                <p>Jl. Pendidikan Raya No. 88, Kota Bandung, Jawa Barat 40123</p>
+              </div>
+              <div class="info-item">
+                <strong>Jam Operasional</strong>
+                <p>Senin – Jumat: 07.00 – 15.30 WIB | Sabtu: 08.00 – 12.00 WIB</p>
+              </div>
+              <div class="info-item">
+                <strong>Telepon &amp; Email</strong>
+                <p>(022) 8765-4321 | info@smanusantaracendekia.sch.id</p>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="#" aria-label="Instagram" class="social-pill">Instagram</a>
+              <a href="#" aria-label="YouTube" class="social-pill">YouTube</a>
+              <a href="#" aria-label="LinkedIn" class="social-pill">LinkedIn</a>
+            </div>
+          </div>
+
+          <div class="kontak-form-card">
+            <h3>Formulir Pertanyaan / PPDB</h3>
+            <form id="ppdbForm" novalidate>
+              <div class="form-group">
+                <label for="nama">Nama Lengkap</label>
+                <input type="text" id="nama" name="nama" placeholder="Contoh: Budi Santoso" required />
+                <small class="error-msg" id="errorNama"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Alamat Email</label>
+                <input type="email" id="email" name="email" placeholder="nama@email.com" required />
+                <small class="error-msg" id="errorEmail"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="telepon">Nomor WhatsApp</label>
+                <input type="tel" id="telepon" name="telepon" placeholder="081234567890" required />
+                <small class="error-msg" id="errorTelepon"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="pesan">Pertanyaan / Keperluan</label>
+                <textarea id="pesan" name="pesan" rows="4" placeholder="Tuliskan pertanyaan mengenai PPDB atau program sekolah..." required></textarea>
+                <small class="error-msg" id="errorPesan"></small>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">Kirim Pesan</button>
+
+              <div class="form-status" id="formStatus" role="alert" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <strong>SMA Nusantara Cendekia</strong>
+        <p>Unggul dalam Prestasi, Luhur dalam Budi Pekerti.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil</a>
+        <a href="#program">Program</a>
+        <a href="#berita">Berita</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+      <div class="footer-copy">
+        &copy; 2026 SMA Nusantara Cendekia. Hak Cipta Dilindungi.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================== MODAL DETAIL PROGRAM ======================== -->
+  <div class="modal-overlay" id="programModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button class="modal-close" id="closeProgramModal" aria-label="Tutup modal">&times;</button>
+      <span class="badge badge-cyan" id="modalCategory">Program Unggulan</span>
+      <h3 id="modalTitle">Judul Program</h3>
+      <p id="modalDesc">Deskripsi program.</p>
+      <ul class="modal-list" id="modalList"></ul>
+      <div class="modal-footer">
+        <a href="#kontak" class="btn btn-primary" id="modalCtaBtn">Tanya Program Ini</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======================== LIGHTBOX GALERI ======================== -->
+  <div class="modal-overlay lightbox-overlay" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-box">
+      <button class="modal-close lightbox-close" id="closeLightbox" aria-label="Tutup galeri">&times;</button>
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
